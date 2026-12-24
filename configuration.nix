@@ -45,6 +45,7 @@
     curl
     dwm
     wget
+    st
     btop
     alacritty
     dmenu
