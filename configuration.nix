@@ -13,7 +13,7 @@
   time.timeZone = "Europe/Madrid";
   i18n.defaultLocale = "en_US.UTF-8";
 
-  # Wayland compositor
+  # X11 (dwm)
   services.xserver = {
     enable = true;
 
