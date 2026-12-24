@@ -44,6 +44,8 @@
     git
     curl
     dwm
+    gh
+    xclip
     wget
     st
     btop
