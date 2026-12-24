@@ -14,7 +14,14 @@
   i18n.defaultLocale = "en_US.UTF-8";
 
   # Wayland compositor
-  programs.dwl.enable = true;
+  services.xserver = {
+    enable = true;
+
+    windowManager.dwm = {
+    enable = true;
+    package = pkgs.dwm;
+  };
+};
 
   # Audio
   security.rtkit.enable = true;
@@ -36,11 +43,15 @@
     neovim
     git
     curl
+    dwm
     wget
     btop
     alacritty
-    waybar
-    wmenu
+    dmenu
+    xsetroot
+    xrandr
+    xinit
+    xterm
     firefox
   ];
 
